@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aayush Gangwar | Portfolio</title>
+  <meta name="description" content="Portfolio of Aayush Gangwar - Aspiring Artificial Intelligence Engineer & Web Developer. Explore my projects, education and connect with me." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">A<span>.</span></a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#connect" class="nav-link">Connect</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero section" id="home">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="hero-greeting">👋 Hello, I'm</p>
+          <!-- EDIT: apna naam yahan likhein -->
+          <h1 class="hero-title">Aayush Gangwar</h1>
+          <h2 class="hero-subtitle">I'm <span id="typed-text"></span><span class="cursor">|</span></h2>
+          <p class="hero-desc">
+            I'm an aspiring Artificial Intelligence engineer who loves turning ideas into intelligent, clean and user-friendly experiences.
+            From human-like Artificial Intelligence assistants to responsive websites, I enjoy building things that make life easier.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="#connect" class="btn btn-outline">Connect With Me</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="code-card" aria-hidden="true">
+            <div class="code-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="code-title">portfolio.js</span>
+            </div>
+            <pre class="code-body"><code><span class="cm">// Building intelligent things, one line at a time</span>
+<span class="kw">const</span> developer = {
+  name: <span class="str">"Aayush Gangwar"</span>,
+  skills: [<span class="str">"Python"</span>, <span class="str">"Artificial Intelligence / ML"</span>, <span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"JavaScript"</span>],
+  passion: <span class="str">"Building smart &amp; useful things"</span>,
+  hireable: <span class="kw">true</span>
+};
+
+<span class="kw">function</span> <span class="fn">buildAwesomeThings</span>() {
+  <span class="kw">return</span> <span class="str">"Let's build the future with Artificial Intelligence!"</span>;
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">My Work</span>
+          <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+          <p class="section-desc">A selection of things I have built while learning and experimenting with code.</p>
+        </div>
+
+        <div class="filter-buttons reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="ai">Artificial Intelligence</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+        </div>
+
+        <div class="projects-grid reveal" id="projects-grid">
+
+          <article class="project-card" data-category="ai">
+            <div class="project-thumb thumb-1"><span>🤖</span></div>
+            <div class="project-body">
+              <h3 class="project-title">Human-like Artificial Intelligence Assistant</h3>
+              <p class="project-desc">A conversational Artificial Intelligence assistant designed to understand user queries and respond in a natural, human-like way.</p>
+              <div class="project-tags">
+                <span class="tag">Python</span><span class="tag">Artificial Intelligence</span><span class="tag">NLP</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/aayush3024/Human-like-AI-school-Assitant" target="_blank" rel="noopener" aria-label="Source code of Human-like Artificial Intelligence Assistant on GitHub">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-thumb thumb-2"><span>📝</span></div>
+            <div class="project-body">
+              <h3 class="project-title">Echo Desk – School Complaint Portal</h3>
+              <p class="project-desc">A web-based complaint portal where students and parents can raise school-related complaints and track their status online.</p>
+              <div class="project-tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Web</span>
+              </div>
+              <div class="project-links">
+                <a href="https://echo-desk-2ljl.vercel.app/" target="_blank" rel="noopener" aria-label="Live demo of Echo Desk School Complaint Portal">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+                <a href="#" target="_blank" rel="noopener" aria-label="Source code of Echo Desk School Complaint Portal">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                  Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">My Journey</span>
+          <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+          <p class="section-desc">The academic milestones and courses that shaped my love for technology.</p>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="timeline-card">
+              <span class="timeline-year">2025 – 2029</span>
+              <h3 class="timeline-title">B.Tech in Computer Science (Artificial Intelligence)</h3>
+              <p class="timeline-place">Galgotias College of Engineering and Technology, Noida</p>
+              <p class="timeline-text">Pursuing B.Tech CS (Artificial Intelligence) with a keen interest in Python programming, web development and machine learning, and working towards becoming an Artificial Intelligence Engineer.</p>
+              <span class="timeline-score">Aspiring Artificial Intelligence Engineer</span>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="timeline-card">
+              <span class="timeline-year">2025</span>
+              <h3 class="timeline-title">Intermediate (Class XII)</h3>
+              <p class="timeline-place">Board of High School and Intermediate Education, Uttar Pradesh</p>
+              <p class="timeline-text">Completed intermediate education under the Uttar Pradesh Board, strengthening my academic foundation and preparing for engineering.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="timeline-card">
+              <span class="timeline-year">2023</span>
+              <h3 class="timeline-title">High School (Class X)</h3>
+              <p class="timeline-place">Board of High School and Intermediate Education, Uttar Pradesh</p>
+              <p class="timeline-text">Completed secondary education under the Uttar Pradesh Board and discovered a growing interest in computers and technology.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONNECT ================= -->
+    <section class="section" id="connect">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Connect <span class="gradient-text">With Me</span></h2>
+          <p class="section-desc">Have a project idea, a job opportunity, or just want to say hello? My inbox is always open.</p>
+        </div>
+
+        <div class="connect-grid">
+
+          <div class="connect-info reveal">
+            <p class="connect-text">
+              I'm always excited to collaborate on new projects and learn from others.
+              Feel free to reach out through any of the channels below — I'll get back to you as soon as I can!
+            </p>
+
+            <div class="info-list">
+              <div class="info-item">
+                <div class="info-icon">📧</div>
+                <div>
+                  <h4>Email</h4>
+                  <a href="mailto:gangwaraayush1987@gmail.com">gangwaraayush1987@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon">📍</div>
+                <div>
+                  <h4>Location</h4>
+                  <span class="info-value">Noida, India</span>
+                </div>
+              </div>
+            </div>
+
+            <h4 class="socials-title">Find me on</h4>
+            <div class="socials">
+              <a href="https://github.com/aayush3024" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/aayush-gangwar-ba30322a0" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" autocomplete="name" />
+                <small class="error-message"></small>
+              </div>
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
+                <small class="error-message"></small>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message here..."></textarea>
+              <small class="error-message"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> <span class="footer-name">Aayush Gangwar</span>. All rights reserved.</p>
+      <p class="footer-note">Built with ❤️ using HTML, CSS &amp; JavaScript</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
